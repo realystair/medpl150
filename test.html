@@ -1,0 +1,727 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Creative Portfolio ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #edb6d0;
+  --pink-light: #fff0f6;
+  --lavender: #dcd0f2;
+  --blue: #d4ebf7;
+  --purple: #a58bbd;
+  --text: #78677f;
+  --white: #fffafd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #fff9fc;
+  color: var(--text);
+  line-height: 1.8;
+}
+
+/* BACKGROUND */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 10% 15%, #fbe1ed, transparent 35%),
+    radial-gradient(circle at 90% 75%, #e8e0fa, transparent 40%),
+    linear-gradient(135deg, #fffafd, #f9f4fc);
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  padding: 65px 20px 45px;
+  background: linear-gradient(
+    130deg,
+    #f9dfeb,
+    #e9def8,
+    #dff0f9
+  );
+  border-bottom: 3px double white;
+}
+
+.header-decoration {
+  font-size: 14px;
+  letter-spacing: 5px;
+  color: #b28bb9;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 5vw, 48px);
+  color: #bd83a8;
+  line-height: 1.3;
+  margin: 15px 0;
+}
+
+header h1 span {
+  color: #a995ce;
+}
+
+header p {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 13px;
+  background: rgba(255,250,253,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f1d9e8;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a77eaa;
+  padding: 7px 15px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 25px;
+  transition: .3s;
+}
+
+nav a:hover {
+  background: #f5dce9;
+  color: #a36f9a;
+}
+
+/* MAIN LAYOUT */
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 25px;
+}
+
+.section {
+  margin-bottom: 65px;
+  scroll-margin-top: 85px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-heading .subtitle {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #b99bc9;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  color: #bb82a8;
+  font-size: 35px;
+  margin-top: 5px;
+}
+
+.section-heading .divider {
+  color: #dba6c8;
+  letter-spacing: 8px;
+}
+
+/* ABOUT */
+
+.about-box {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 30px;
+  align-items: center;
+  background: rgba(255,255,255,.8);
+  padding: 30px;
+  border: 1px solid #f2dce9;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(210,170,200,.13);
+}
+
+.profile-placeholder {
+  height: 230px;
+  background: linear-gradient(
+    140deg,
+    #f6d9e9,
+    #e1d5f5,
+    #d9eff8
+  );
+  border: 7px solid white;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 50px;
+}
+
+.about-text h3 {
+  font-family: 'Playfair Display', serif;
+  color: #b77eaa;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.about-text p {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.tags {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.tag {
+  background: #fff0f6;
+  color: #b17ea4;
+  border: 1px solid #f1d5e6;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 10px;
+}
+
+/* ASSIGNMENT CATEGORIES */
+
+.category {
+  margin: 40px 0 18px;
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #f8e2ed, #eee7fa, #e5f2fa);
+  border-radius: 12px;
+  color: #9d79a6;
+  font-weight: 700;
+  font-size: 14px;
+  border-left: 4px solid #dba8c8;
+}
+
+.assignment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.assignment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #f1dce9;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(210,170,200,.10);
+  transition: .3s;
+}
+
+.assignment:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(210,170,200,.22);
+  border-color: #e5b4d1;
+}
+
+.assignment h3 {
+  font-family: 'Playfair Display', serif;
+  color: #a87fa8;
+  font-size: 17px;
+}
+
+.assignment p {
+  font-size: 11px;
+  color: #a99baa;
+  margin-top: 3px;
+}
+
+.assignment-icon {
+  font-size: 25px;
+  color: #d99fbe;
+  flex-shrink: 0;
+}
+
+.assignment-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.view-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #bd83aa;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* READINGS */
+
+.reading-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 13px;
+}
+
+.reading {
+  background: rgba(255,255,255,.9);
+  border: 1px solid #eddaeb;
+  border-radius: 14px;
+  padding: 17px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  transition: .3s;
+}
+
+.reading:hover {
+  background: #fff0f6;
+  transform: translateX(5px);
+}
+
+.reading h3 {
+  font-size: 13px;
+  color: #a77da8;
+}
+
+.reading p {
+  font-size: 10px;
+  color: #ad9eae;
+}
+
+.reading-number {
+  color: #d29cbd;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: linear-gradient(90deg,#f8e4ef,#e9e1f8,#e2f1f8);
+  font-size: 11px;
+  color: #9c80a5;
+  border-top: 2px solid white;
+}
+
+footer .heart {
+  font-size: 20px;
+  color: #d991b8;
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+  .about-box {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-placeholder {
+    height: 250px;
+  }
+
+  .assignment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    gap: 2px;
+  }
+
+  nav a {
+    padding: 6px 9px;
+    font-size: 10px;
+  }
+
+  .container {
+    padding: 35px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="header-decoration">
+    ୨୧ ─────── ♡ ─────── ୨୧
+  </div>
+
+  <h1>
+    MEDPL150: <span>Visual Communication</span><br>
+    & Interactive Design
+  </h1>
+
+  <p>FALL 2026 · CREATIVE PORTFOLIO</p>
+
+  <br>
+
+  <p>♡ WELCOME TO MY CREATIVE SPACE ♡</p>
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#about">ABOUT ME</a>
+  <a href="#assignments">ASSIGNMENTS</a>
+  <a href="#readings">READINGS</a>
+</nav>
+
+<main class="container">
+
+<!-- ABOUT ME -->
+
+<section class="section" id="about">
+
+  <div class="section-heading">
+    <div class="subtitle">A little introduction</div>
+    <h2>Creative Statement & About Me</h2>
+    <div class="divider">♡ ── ୨୧ ── ♡</div>
+  </div>
+
+  <div class="about-box">
+
+    <!-- Replace this with your own photo -->
+    <div class="profile-placeholder">
+      ♡ ୨୧
+    </div>
+
+    <div class="about-text">
+
+      <h3>Hello, welcome! ♡</h3>
+
+      <p>
+        Hi! My name is [YOUR NAME], and welcome to my
+        creative portfolio!
+      </p>
+
+      <p>
+        I'm a student interested in graphic design,
+        visual communication, digital media, and
+        creative storytelling.
+      </p>
+
+      <p>
+        My creative interests include K-pop, anime,
+        Japanese idol culture, visual novels, and
+        Y2K-inspired aesthetics. I enjoy exploring how
+        typography, color, composition, and imagery
+        can communicate ideas and emotions.
+      </p>
+
+      <p>
+        This website serves as a collection of my work
+        throughout the semester, documenting my
+        progress, experiments, and creative development.
+      </p>
+
+      <div class="tags">
+        <span class="tag">GRAPHIC DESIGN</span>
+        <span class="tag">DIGITAL MEDIA</span>
+        <span class="tag">K-POP</span>
+        <span class="tag">ANIME</span>
+        <span class="tag">VISUAL STORYTELLING</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ASSIGNMENTS -->
+
+<section class="section" id="assignments">
+
+  <div class="section-heading">
+    <div class="subtitle">The creative collection</div>
+    <h2>Assignments</h2>
+    <div class="divider">♡ ── ୨୧ ── ♡</div>
+    <p>My projects and creative explorations throughout the semester.</p>
+  </div>
+
+  <!-- ORAL PRESENTATION -->
+
+  <div class="category">
+    ♡ Oral Presentation
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-PRESENTATION-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Visual Analysis Presentation</h3>
+          <p>Final oral presentation</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">🎀</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 1 -->
+
+  <div class="category">
+    ♡ Cropped, Resized Images
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-1-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 1</h3>
+          <p>Cropped and resized images</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">🖼️</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 2 -->
+
+  <div class="category">
+    ♡ Depth of Field
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-2-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 2</h3>
+          <p>Photography and depth of field</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">📷</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 3 + 4 -->
+
+  <div class="category">
+    ♡ Photomontage, Collage and Compositing
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-3-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 3 + 4</h3>
+          <p>Photomontage and digital collage</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">✂️</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 5 -->
+
+  <div class="category">
+    ♡ Type, Layouts and Grids
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-5-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 5</h3>
+          <p>Typography and layout experiments</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">✒️</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 6 -->
+
+  <div class="category">
+    ♡ Color, Pattern, and Illustration
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-6-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 6</h3>
+          <p>Color theory and illustration</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">🌷</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 7 -->
+
+  <div class="category">
+    ♡ Animation
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-7-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 7</h3>
+          <p>Animation project · Work in progress</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">🎞️</span>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- HOMEWORK 8 -->
+
+  <div class="category">
+    ♡ Interactive Story
+  </div>
+
+  <div class="assignment-grid">
+
+    <a class="assignment-link" href="YOUR-HOMEWORK-8-LINK">
+      <div class="assignment">
+        <div>
+          <h3>Homework 8</h3>
+          <p>Interactive storytelling and design</p>
+          <span class="view-link">VIEW PROJECT ↗</span>
+        </div>
+        <span class="assignment-icon">📖</span>
+      </div>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- READINGS -->
+
+<section class="section" id="readings">
+
+  <div class="section-heading">
+    <div class="subtitle">Thoughts & reflections</div>
+    <h2>Readings</h2>
+    <div class="divider">♡ ── ୨୧ ── ♡</div>
+    <p>Written reflections and responses to course readings.</p>
+  </div>
+
+  <div class="reading-list">
+
+    <a class="assignment-link" href="YOUR-REFLECTION-1-LINK">
+      <div class="reading">
+        <div>
+          <h3>Reflection #1</h3>
+          <p>In Plato's Cave · Susan Sontag</p>
+        </div>
+        <span class="reading-number">01</span>
+      </div>
+    </a>
+
+    <a class="assignment-link" href="YOUR-REFLECTION-2-LINK">
+      <div class="reading">
+        <div>
+          <h3>Reflection #2</h3>
+          <p>Your Brain on ChatGPT</p>
+        </div>
+        <span class="reading-number">02</span>
+      </div>
+    </a>
+
+    <a class="assignment-link" href="YOUR-REFLECTION-3-LINK">
+      <div class="reading">
+        <div>
+          <h3>Reflection #3</h3>
+          <p>Motherhood in Crisis · My Stolen Future</p>
+        </div>
+        <span class="reading-number">03</span>
+      </div>
+    </a>
+
+    <a class="assignment-link" href="YOUR-REFLECTION-4-LINK">
+      <div class="reading">
+        <div>
+          <h3>Reflection #4</h3>
+          <p>Artist Talk with Sara Stern</p>
+        </div>
+        <span class="reading-number">04</span>
+      </div>
+    </a>
+
+    <a class="assignment-link" href="YOUR-REFLECTION-5-LINK">
+      <div class="reading">
+        <div>
+          <h3>Reflection #5</h3>
+          <p>The Rising Risk, and How We Stop It</p>
+        </div>
+        <span class="reading-number">05</span>
+      </div>
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="heart">♡ ୨୧ ♡</div>
+
+  <p>THANK YOU FOR VISITING MY PORTFOLIO!</p>
+
+  <p>MEDPL150 · FALL 2026</p>
+
+  <p>DESIGNED WITH LOVE ♡</p>
+
+</footer>
+
+</body>
+</html>
