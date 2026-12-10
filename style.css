@@ -353,3 +353,23 @@ footer .heart {
     padding: 35px 18px;
   }
 }
+
+/* Assignment Box */
+
+.assignment-box {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  background: rgba(255,255,255,.8);
+  padding: 30px;
+  border: 1px solid #f2dce9;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(210,170,200,.13);
+}
+.assignment-text {
+    font-size: 13px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+}
